@@ -2,33 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
-    <loc>https://blog.unto.eu.org/tags/</loc>
-    
-    <lastmod>2026-11-28</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.unto.eu.org/wordScenery/</loc>
-    
-    <lastmod>2026-11-28</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.unto.eu.org/worldViews/</loc>
-    
-    <lastmod>2026-11-28</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://blog.unto.eu.org/posts/4a17b156/</loc>
     
     <lastmod>2026-11-28</lastmod>
@@ -56,7 +29,7 @@
   </url>
   
   <url>
-    <loc>https://blog.unto.eu.org/posts/b8d26614/</loc>
+    <loc>https://blog.unto.eu.org/posts/c71308be/</loc>
     
     <lastmod>2026-11-28</lastmod>
     
@@ -65,7 +38,7 @@
   </url>
   
   <url>
-    <loc>https://blog.unto.eu.org/posts/c71308be/</loc>
+    <loc>https://blog.unto.eu.org/posts/b8d26614/</loc>
     
     <lastmod>2026-11-28</lastmod>
     
@@ -244,6 +217,33 @@
     <priority>0.6</priority>
   </url>
   
+  <url>
+    <loc>https://blog.unto.eu.org/tags/</loc>
+    
+    <lastmod>2026-11-28</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.unto.eu.org/wordScenery/</loc>
+    
+    <lastmod>2026-11-28</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.unto.eu.org/worldViews/</loc>
+    
+    <lastmod>2026-11-28</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
 
   <url>
     <loc>https://blog.unto.eu.org/</loc>
@@ -317,6 +317,20 @@
   </url>
   
   <url>
+    <loc>https://blog.unto.eu.org/tags/GitHub-Actions/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.unto.eu.org/tags/%E8%87%AA%E5%8A%A8%E5%8C%96%E9%83%A8%E7%BD%B2/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://blog.unto.eu.org/tags/eNSP/</loc>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
@@ -332,20 +346,6 @@
   
   <url>
     <loc>https://blog.unto.eu.org/tags/NAT/</loc>
-    <lastmod>2026-11-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.unto.eu.org/tags/GitHub-Actions/</loc>
-    <lastmod>2026-11-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.unto.eu.org/tags/%E8%87%AA%E5%8A%A8%E5%8C%96%E9%83%A8%E7%BD%B2/</loc>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -487,6 +487,13 @@
   </url>
   
   <url>
+    <loc>https://blog.unto.eu.org/categories/%E8%AE%B0%E5%BD%95/%E5%8D%9A%E5%AE%A2/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://blog.unto.eu.org/categories/%E8%AE%B0%E5%BD%95/%E7%BD%91%E7%BB%9C/</loc>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
@@ -494,7 +501,7 @@
   </url>
   
   <url>
-    <loc>https://blog.unto.eu.org/categories/%E8%AE%B0%E5%BD%95/%E5%8D%9A%E5%AE%A2/</loc>
+    <loc>https://blog.unto.eu.org/categories/%E6%95%99%E7%A8%8B/%E8%B7%AF%E7%94%B1%E5%99%A8/</loc>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -508,13 +515,6 @@
   </url>
   
   <url>
-    <loc>https://blog.unto.eu.org/categories/%E8%AE%B0%E5%BD%95/%E7%BC%96%E7%A8%8B/</loc>
-    <lastmod>2026-11-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://blog.unto.eu.org/categories/%E6%95%99%E7%A8%8B/%E5%8D%9A%E5%AE%A2/</loc>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
@@ -522,7 +522,7 @@
   </url>
   
   <url>
-    <loc>https://blog.unto.eu.org/categories/%E6%95%99%E7%A8%8B/%E8%B7%AF%E7%94%B1%E5%99%A8/</loc>
+    <loc>https://blog.unto.eu.org/categories/%E8%AE%B0%E5%BD%95/%E7%BC%96%E7%A8%8B/</loc>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
