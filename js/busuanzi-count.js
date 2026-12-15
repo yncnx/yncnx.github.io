@@ -1,6 +1,6 @@
 /*
  * Busuanzi visitor counter (corrected for anzhiyu theme).
- * The cdn.busuanzi.cc abbr script returns keys WITHOUT the "_value_" prefix
+ * The official API returns keys WITHOUT the "_value_" prefix
  * (e.g. busuanzi_site_uv), but the theme renders elements WITH the prefix
  * (busuanzi_value_site_uv). That mismatch left the loading spinner forever.
  * This self-hosted script maps the API response to the theme's standard IDs
@@ -12,7 +12,7 @@
   // must be re-applied — skipping the fetch alone would leave the new spinner.
   window.__busuanziData = window.__busuanziData || {};
 
-  var API = 'https://cdn.busuanzi.cc/abbr-api.php';
+  var API = 'https://cdn.busuanzi.cc/api.php';
 
   var map = {
     busuanzi_site_uv: 'busuanzi_value_site_uv',
@@ -44,12 +44,22 @@
     body: JSON.stringify({ url: location.href, referrer: document.referrer }),
     signal: controller.signal
   })
-    .then(function (r) { return r.json(); })
+    .then(function (r) {
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      return r.json();
+    })
     .then(function (data) {
       clearTimeout(timer);
       if (!data) return;
       window.__busuanziData[pageKey] = data;
       apply(data);
     })
-    .catch(function (e) { console.error('[busuanzi]', e); });
+    .catch(function (e) {
+      for (var key in map) {
+        var el = document.getElementById(map[key]);
+        if (el) el.textContent = '—';
+      }
+      console.error('[busuanzi]', e);
+    })
+    .finally(function () { clearTimeout(timer); });
 })();
